@@ -71,4 +71,4 @@ This repository contains the application installer. Source code and detailed tec
 
 ## 📜 License
 
-License information will be added separately.
+All rights reserved. No open-source license has been applied.
